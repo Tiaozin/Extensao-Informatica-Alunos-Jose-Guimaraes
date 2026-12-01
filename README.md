@@ -12,7 +12,7 @@ Enquanto outros colegas do curso direcionaram suas ações de extensão a estuda
 - **Visita de preparação (26/10/2026):** reconhecimento do laboratório, verificação dos computadores e organização da estrutura.
 - **Aulas (27, 28 e 29/10/2026):** atividades para o 1º e 2º períodos e para o 1º ao 5º ano.
 
-## Atividades
+## Atividades 
 
 - **Jogos didáticos por turma:** matemática, caça-palavras, desenhos para colorir e outros, escolhidos junto com as professoras.
 - **Peças do computador:** apresentação em todas as turmas, com linguagem adaptada a cada idade.
@@ -63,3 +63,7 @@ A atividade foi muito bem avaliada e abriu caminho para uma nova etapa da parcer
 ## Agradecimentos
 
 À direção da Escola Municipal José Guimarães, representada por **Eloísa Braga Procópio**, pela receptividade. À coordenadora **Edna Scarquette de Souza** e às professoras de cada turma, pelo apoio na escolha das atividades. Um agradecimento especial ao professor **Walisson Rosalvo Salvador Guimarães**, que apoiou e orientou o grupo em todas as etapas.
+
+## 👥 Participantes e Créditos
+* [Alex de Jesus](https://github.com)
+* [João Emanuel](https://github.com)
