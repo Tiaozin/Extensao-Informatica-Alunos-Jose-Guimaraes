@@ -1,4 +1,4 @@
-# Informática básica e jogos didáticos para os alunos da Escola Municipal José Guimarães
+# Informática básica e jogos didáticos para os alunos da Escola Municipal José Guimarães 
 
 Ação de extensão realizada por estudantes de Sistemas de Informação do **IFMG Campus São João Evangelista** na **Escola Municipal José Guimarães**, nos dias **27, 28 e 29 de outubro de 2026**, com alunos do 1º e 2º períodos e do 1º ao 5º ano.
 
