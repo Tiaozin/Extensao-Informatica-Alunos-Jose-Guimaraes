@@ -33,27 +33,37 @@ A extensão é um caminho de mão dupla: quem leva conhecimento também aprende 
 
 ## Resultado e continuidade
 
-A atividade foi muito bem avaliada e abriu caminho para uma nova etapa da parceria: a escola solicitou um curso de informática básica para as professoras, realizado em 18 de novembro de 2026 (veja o repositório do Projeto 2).
+A atividade foi muito bem avaliada e abriu caminho para uma nova etapa da parceria: a escola solicitou um curso de informática básica para as professoras, realizado em 18 de novembro de 2026 (veja o [repositório do Projeto 2](https://github.com/tiaozin/Extensao-Curso-Professoras-Jose-Guimaraes)).
 
 ## Fotos
 
-![Alunos usando os jogos didáticos](imagens/jogos.jpg)
-![Alunos usando os jogos didáticos](imagens/jogos1.jpg)
-*Alunos nos jogos didáticos no computador.*
+<p align="center">
+  <img src="imagens/jogos.jpg" alt="Aluna usando um jogo didático no computador" width="45%">
+  <img src="imagens/jogos1.jpg" alt="Alunos jogando no laboratório de informática" width="45%">
+</p>
+<p align="center"><em>Alunos nos jogos didáticos no computador.</em></p>
 
-![Apresentação das peças do computador](imagens/pecas-computador.jpg)
-*Explicação das peças do computador.*
+<p align="center">
+  <img src="imagens/pecas-computador.jpg" alt="Estudante do IFMG mostrando as peças do computador" width="60%">
+</p>
+<p align="center"><em>Explicação das peças do computador.</em></p>
 
-![Roleta de matemática](imagens/roleta-matematica.jpg)
-*Roleta de matemática: disputa entre os alunos.*
+<p align="center">
+  <img src="imagens/roleta-matematica.jpg" alt="Alunos participando da roleta de matemática" width="60%">
+</p>
+<p align="center"><em>Roleta de matemática: disputa entre os alunos.</em></p>
 
-![Estudantes do IFMG com os alunos da escola](imagens/equipe-com-alunos.jpg)
-![Estudantes do IFMG com os alunos da escola](imagens/equipe-com-alunos2.jpg)
-![Estudantes do IFMG com os alunos da escola](imagens/equipe-com-alunos3.jpg)
-*Estudantes do IFMG com os alunos da Escola Municipal José Guimarães.*
+<p align="center">
+  <img src="imagens/equipe-com-alunos.jpg" alt="Estudantes do IFMG com alunos da escola" width="30%">
+  <img src="imagens/equipe-com-alunos2.jpg" alt="Estudantes do IFMG com alunos da escola" width="30%">
+  <img src="imagens/equipe-com-alunos3.jpg" alt="Estudantes do IFMG com alunos da escola" width="30%">
+</p>
+<p align="center"><em>Estudantes do IFMG com os alunos da Escola Municipal José Guimarães.</em></p>
 
-![Equipe com o professor Walisson](imagens/equipe-com-professor-e-alunos.jpg)
-*Equipe com o professor orientador Walisson Rosalvo Salvador Guimarães.*
+<p align="center">
+  <img src="imagens/equipe-com-professor-e-alunos.jpg" alt="Equipe do IFMG, professor orientador e alunos da escola" width="60%">
+</p>
+<p align="center"><em>Equipe com o professor orientador Walisson Rosalvo Salvador Guimarães e os alunos.</em></p>
 
 ## Agradecimentos
 
