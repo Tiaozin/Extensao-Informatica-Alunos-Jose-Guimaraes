@@ -35,6 +35,26 @@ A extensão é um caminho de mão dupla: quem leva conhecimento também aprende 
 
 A atividade foi muito bem avaliada e abriu caminho para uma nova etapa da parceria: a escola solicitou um curso de informática básica para as professoras, realizado em 18 de novembro de 2026 (veja o repositório do Projeto 2).
 
+## Fotos
+
+![Alunos usando os jogos didáticos](imagens/jogos.jpg)
+![Alunos usando os jogos didáticos](imagens/jogos1.jpg)
+*Alunos nos jogos didáticos no computador.*
+
+![Apresentação das peças do computador](imagens/pecas-computador.jpg)
+*Explicação das peças do computador.*
+
+![Roleta de matemática](imagens/roleta-matematica.jpg)
+*Roleta de matemática: disputa entre os alunos.*
+
+![Estudantes do IFMG com os alunos da escola](imagens/equipe-com-alunos.jpg)
+![Estudantes do IFMG com os alunos da escola](imagens/equipe-com-alunos2.jpg)
+![Estudantes do IFMG com os alunos da escola](imagens/equipe-com-alunos3.jpg)
+*Estudantes do IFMG com os alunos da Escola Municipal José Guimarães.*
+
+![Equipe com o professor Walisson](imagens/equipe-com-professor-e-alunos.jpg)
+*Equipe com o professor orientador Walisson Rosalvo Salvador Guimarães.*
+
 ## Agradecimentos
 
 À direção da Escola Municipal José Guimarães, representada por **Eloísa Braga Procópio**, pela receptividade. À coordenadora **Edna Scarquette de Souza** e às professoras de cada turma, pelo apoio na escolha das atividades. Um agradecimento especial ao professor **Walisson Rosalvo Salvador Guimarães**, que apoiou e orientou o grupo em todas as etapas.
