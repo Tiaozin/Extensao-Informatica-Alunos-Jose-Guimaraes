@@ -49,11 +49,6 @@ A atividade foi muito bem avaliada e abriu caminho para uma nova etapa da parcer
 <p align="center"><em>Explicação das peças do computador.</em></p>
 
 <p align="center">
-  <img src="imagens/roleta-matematica.jpg" alt="Alunos participando da roleta de matemática" width="60%">
-</p>
-<p align="center"><em>Roleta de matemática: disputa entre os alunos.</em></p>
-
-<p align="center">
   <img src="imagens/equipe-com-alunos.jpg" alt="Estudantes do IFMG com alunos da escola" width="30%">
   <img src="imagens/equipe-com-alunos2.jpg" alt="Estudantes do IFMG com alunos da escola" width="30%">
   <img src="imagens/equipe-com-alunos3.jpg" alt="Estudantes do IFMG com alunos da escola" width="30%">
