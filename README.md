@@ -60,6 +60,6 @@ A atividade foi muito bem avaliada e abriu caminho para uma nova etapa da parcer
 </p>
 <p align="center"><em>Equipe com o professor orientador Walisson Rosalvo Salvador Guimarães e os alunos.</em></p>
 
-## Agradecimentoss
+## Agradecimentos
 
 À direção da Escola Municipal José Guimarães, representada por **Eloísa Braga Procópio**, pela receptividade. À coordenadora **Edna Scarquette de Souza** e às professoras de cada turma, pelo apoio na escolha das atividades. Um agradecimento especial ao professor **Walisson Rosalvo Salvador Guimarães**, que apoiou e orientou o grupo em todas as etapas.
